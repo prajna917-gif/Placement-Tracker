@@ -1,11 +1,3 @@
-# Placement-Tracker
-
-
-
-
-
-
-
 \# Placement Tracker
 
 
@@ -15,6 +7,8 @@ A full-stack web app to help students track and improve their placement readines
 
 
 \## Features
+
+
 
 \- User authentication (signup/login with JWT)
 
@@ -28,6 +22,8 @@ A full-stack web app to help students track and improve their placement readines
 
 \## Tech Stack
 
+
+
 \*\*Frontend:\*\* React (Vite), React Router, Axios
 
 \*\*Backend:\*\* Node.js, Express, Sequelize, SQLite
@@ -38,19 +34,9 @@ A full-stack web app to help students track and improve their placement readines
 
 \## How Scoring Works
 
+
+
 The resume and interview scorers are rule-based heuristic engines — they check resume structure (sections, action verbs, measurable achievements) and interview answer quality (length, relevance, filler words). They run fully offline with no external API or cost.
-
-
-
-\## Project Structure
-
-
-
-placement-tracker/
-
-├── backend/ # Express API, SQLite database, scoring logic
-
-└── frontend/ # React app (Vite)
 
 
 
@@ -92,7 +78,7 @@ Runs on http://localhost:5173
 
 \## Author
 
+
+
 Prajna — B.E. Computer Science \& Engineering, KVG College of Engineering
-
-
 
