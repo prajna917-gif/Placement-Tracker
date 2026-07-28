@@ -39,6 +39,4 @@ npm run dev
 
 Runs on http://localhost:5173
 
-## Author
 
-Prajna — B.E. Computer Science and Engineering, KVG College of Engineering
